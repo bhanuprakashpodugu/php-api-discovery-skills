@@ -1,0 +1,40 @@
+{
+  "name": "@bhanuprakashpodugu/php-api-discovery-skills",
+  "version": "1.0.0",
+  "description": "PHP API Discovery & Documentation skill - Reverse-engineer REST APIs from Laravel, Symfony, Slim, and other PHP frameworks into OpenAPI specs, JSON schemas, and business catalogs.",
+  "keywords": [
+    "php",
+    "api",
+    "openapi",
+    "swagger",
+    "documentation",
+    "laravel",
+    "symfony",
+    "slim",
+    "skills",
+    "claude",
+    "code-analysis"
+  ],
+  "author": "bhanuprakashpodugu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhanuprakashpodugu/php-api-discovery-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bhanuprakashpodugu/php-api-discovery-skills/issues"
+  },
+  "homepage": "https://github.com/bhanuprakashpodugu/php-api-discovery-skills",
+  "main": "index.js",
+  "files": [
+    "skills",
+    "index.js",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
